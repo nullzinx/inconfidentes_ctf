@@ -1,18 +1,13 @@
 # Inconfidentes CTF
 
-**Categories:** Web Exploitation + Reverse Engineering
+**Categories:** Reverse Engineering
 **Flag format:** `flag{...}` (32 hex characters inside the braces)
 
 > *Lisbon, 1789. The Royal Council is meeting in secret. You have intercepted the transmission.*
 
 ## Objective
+compile and analyze the `ctf` program, decrypt the Royal Council conversation and recover the flag.
 
-Solve two stages, in order:
-
-1. **Web Exploitation:** explore the web challenge.
-2. **Reverse Engineering:** analyze the `ctf` program, decrypt the Royal Council conversation and recover the flag.
-
-Detailed instructions for both stages are in the [`instructions/`](instructions/) directory. Start there.
 
 ## Requirements
 
